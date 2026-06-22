@@ -395,7 +395,7 @@ tailwind.config = {
   <!-- Hero -->
   <section class="relative h-[751px] w-full overflow-hidden bg-[#030303]">
     <!-- Showroom Mercedes Image as Background centerpiece -->
-    <img alt="Mercedes-AMG GT Coupe" id="hero-car-img" class="absolute inset-0 w-full h-full object-contain md:object-right select-none pointer-events-none transform translate-x-full opacity-0 filter blur-md z-0" src="./hero_mercedes_luxury.png" onerror="this.src='https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=1600&q=90';this.onerror=null;" onload="triggerHeroCarAnimation(this)"/>
+    <img alt="Mercedes-AMG GT Coupe" id="hero-car-img" class="absolute inset-0 w-full h-full object-contain md:object-right select-none pointer-events-none transform translate-x-full opacity-0 filter blur-md z-0" src="./hero_mercedes_luxury.png" onerror="this.src='https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=1600&q=90';this.onerror=null;" onload="(typeof triggerHeroCarAnimation === 'function' ? triggerHeroCarAnimation(this) : (this.classList.remove('translate-x-full','opacity-0','blur-md'), this.classList.add('animate-hero-car')) )"/>
 
     <!-- Shine Sweep Overlay -->
     <div class="absolute inset-0 bg-gradient-to-r from-transparent via-accent-gold/15 to-transparent z-10 pointer-events-none transform -skew-x-12 translate-x-[-150%] shine-overlay"></div>
